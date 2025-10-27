@@ -1,0 +1,51 @@
+🔐 Secure File Storage System with AES
+
+### 📌 Introduction
+In today’s digital landscape, safeguarding sensitive data is paramount.
+This project aims to build a local file storage system that ensures confidentiality and integrity using AES-256 encryption.
+The solution is designed for command-line use, enabling secure file handling without reliance on external platforms.
+
+### 🧠 Abstract
+The Secure File Storage System leverages Python’s `cryptography` library to implement AES encryption via Fernet.
+Users can upload files, encrypt them locally, and store them with a `.enc` extension.
+Each file’s metadata—including filename, timestamp, and SHA-256 hash—is logged to ensure traceability and integrity.
+Decryption is handled securely, with hash verification to detect tampering.
+The project emphasizes reproducibility, auditability, and simplicity through a CLI interface.
+
+### 🛠️ Tools Used
+- **Python 3.x**
+- **cryptography (Fernet)**
+- **Command Prompt (Windows CLI)**
+- **SHA-256 (hashlib)**
+
+### 🧩 Steps Involved in Building the Project
+
+1. **Environment Setup**
+   - Created a virtual environment and installed required libraries using `pip install cryptography`.
+
+2. **Key Management**
+   - Generated a symmetric key using Fernet and stored it securely in `key.key`.
+
+3. **File Encryption**
+   - Read file contents and encrypted them using Fernet.
+   - Saved encrypted files with `.enc` extension.
+
+4. **Metadata Logging**
+   - Captured filename, timestamp, and SHA-256 hash.
+   - Stored metadata in `metadata.txt` for audit and verification.
+
+5. **File Decryption**
+   - Decrypted `.enc` files using the stored key.
+   - Saved output with `_decrypted` suffix for comparison.
+
+6. **Integrity Verification**
+   - Compared original and decrypted file hashes to confirm data integrity.
+
+7. **Command-Line Interface**
+   - Built a simple CLI menu for encryption/decryption operations.
+
+### ✅ Conclusion
+The project successfully demonstrates secure file handling using AES encryption with integrity verification. 
+It provides a lightweight, command-line-based solution suitable for local use and educational purposes. 
+The modular design allows future enhancements such as GUI integration or cloud-based storage.
+This hands-on implementation reinforces core cybersecurity principles including confidentiality, integrity, and auditability.
